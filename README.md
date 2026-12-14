@@ -8,6 +8,8 @@
 
 Building tools that turn raw inputs into experiences: external attack surface intelligence, realtime audio, native desktop, web apps, automation.
 
+<img src="https://img.shields.io/badge/STATUS-TWILIGHT-E91E63?style=for-the-badge&labelColor=141414" alt="Status: TWILIGHT" />
+
 [![GitHub](https://img.shields.io/badge/GITHUB-Traxshbot-181717?style=for-the-badge&logo=github)](https://github.com/Traxshbot)
 [![Twilight Eye](https://img.shields.io/badge/FEATURED-TWILIGHT%20EYE-E91E63?style=for-the-badge&labelColor=141414)](https://github.com/Traxshbot/twilight-eye)
 [![Twilight DJ](https://img.shields.io/badge/FEATURED-TWILIGHT%20DJ-E61E6E?style=for-the-badge&labelColor=1A1A1A)](https://github.com/Traxshbot/twilight-dj)
