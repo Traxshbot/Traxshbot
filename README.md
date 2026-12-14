@@ -27,6 +27,15 @@ A native Windows streaming party DJ with a realtime React console, Web Audio vis
 - **Native desktop** — pywebview + system Edge WebView2, no Electron bundle.
 - **Projector sync** — 30 Hz telemetry from the main console to `/visualizer` over BroadcastChannel.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Traxshbot/twilight-dj/main/docs/screenshots/01-console.jpg" width="100%" alt="Twilight DJ main console" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Traxshbot/twilight-dj/main/docs/screenshots/02-party-ai-ear.jpg" width="49%" alt="Twilight DJ Party AI Ear" />
+  <img src="https://raw.githubusercontent.com/Traxshbot/twilight-dj/main/docs/screenshots/03-projector.jpg" width="49%" alt="Twilight DJ projector telemetry" />
+</p>
+
 [Repository](https://github.com/Traxshbot/twilight-dj) · [Documentation](https://github.com/Traxshbot/twilight-dj#readme)
 
 ---
